@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Todo</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Phosphor Icons for UI elements -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <h1>Tasks</h1>
+                <p class="subtitle" id="task-counter">0 tasks remaining</p>
+            </div>
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="ph ph-moon"></i>
+            </div>
+        </header>
+
+        <main>
+            <form id="todo-form" class="todo-form">
+                <div class="input-group">
+                    <i class="ph ph-plus"></i>
+                    <input type="text" id="todo-input" placeholder="Add a new task..." autocomplete="off" required>
+                </div>
+            </form>
+
+            <ul id="todo-list" class="todo-list">
+                <!-- Todo items will be populated by JS -->
+            </ul>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
